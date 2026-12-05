@@ -1,0 +1,738 @@
+{
+"end": 62.2,
+"step": 0.1,
+"lines": [
+{
+"t0": 0.0,
+"t1": 4.16,
+"words": [
+{
+"w": "ริม",
+"t": 0.0,
+"sp": false,
+"gold": false
+},
+{
+"w": "ทะเลสาบ",
+"t": 0.24,
+"sp": false,
+"gold": false
+},
+{
+"w": "น้ำแข็ง",
+"t": 0.76,
+"sp": false,
+"gold": false
+},
+{
+"w": "มี",
+"t": 1.92,
+"sp": true,
+"gold": false
+},
+{
+"w": "หมู่บ้าน",
+"t": 2.16,
+"sp": false,
+"gold": false
+},
+{
+"w": "โคมไฟ",
+"t": 2.56,
+"sp": false,
+"gold": false
+},
+{
+"w": "เล็กๆ",
+"t": 3.04,
+"sp": false,
+"gold": false
+},
+{
+"w": "ตั้งอยู่",
+"t": 3.56,
+"sp": true,
+"gold": false
+}
+]
+},
+{
+"t0": 4.94,
+"t1": 9.82,
+"words": [
+{
+"w": "ที่นั่น",
+"t": 4.94,
+"sp": false,
+"gold": false
+},
+{
+"w": "มี",
+"t": 5.5,
+"sp": false,
+"gold": false
+},
+{
+"w": "เม่น",
+"t": 5.9,
+"sp": false,
+"gold": false
+},
+{
+"w": "น้อย",
+"t": 6.22,
+"sp": false,
+"gold": false
+},
+{
+"w": "ชื่อ",
+"t": 6.62,
+"sp": false,
+"gold": false
+},
+{
+"w": "ลูกเกด",
+"t": 7.1,
+"sp": true,
+"gold": true
+},
+{
+"w": "เป็น",
+"t": 7.98,
+"sp": true,
+"gold": false
+},
+{
+"w": "คน",
+"t": 8.14,
+"sp": false,
+"gold": false
+},
+{
+"w": "จุดโคม",
+"t": 8.38,
+"sp": false,
+"gold": false
+},
+{
+"w": "ประจำ",
+"t": 8.86,
+"sp": false,
+"gold": false
+},
+{
+"w": "หมู่บ้าน",
+"t": 9.18,
+"sp": false,
+"gold": false
+}
+]
+},
+{
+"t0": 10.68,
+"t1": 15.0,
+"words": [
+{
+"w": "ทุกค่ำ",
+"t": 10.68,
+"sp": false,
+"gold": false
+},
+{
+"w": "เธอ",
+"t": 11.56,
+"sp": true,
+"gold": false
+},
+{
+"w": "จะ",
+"t": 11.72,
+"sp": false,
+"gold": false
+},
+{
+"w": "ถือ",
+"t": 11.96,
+"sp": false,
+"gold": false
+},
+{
+"w": "ไม้ขีดไฟ",
+"t": 12.12,
+"sp": false,
+"gold": false
+},
+{
+"w": "เดิน",
+"t": 13.32,
+"sp": true,
+"gold": false
+},
+{
+"w": "จุดโคม",
+"t": 13.64,
+"sp": false,
+"gold": false
+},
+{
+"w": "ไป",
+"t": 14.12,
+"sp": false,
+"gold": false
+},
+{
+"w": "ทีละดวง",
+"t": 14.28,
+"sp": false,
+"gold": false
+}
+]
+},
+{
+"t0": 15.78,
+"t1": 21.36,
+"words": [
+{
+"w": "แต่",
+"t": 15.78,
+"sp": false,
+"gold": false
+},
+{
+"w": "คืนหนึ่ง",
+"t": 16.02,
+"sp": false,
+"gold": false
+},
+{
+"w": "ลมหนาว",
+"t": 16.98,
+"sp": true,
+"gold": false
+},
+{
+"w": "พัด",
+"t": 17.54,
+"sp": false,
+"gold": false
+},
+{
+"w": "แรง",
+"t": 17.86,
+"sp": false,
+"gold": false
+},
+{
+"w": "โคม",
+"t": 18.58,
+"sp": true,
+"gold": false
+},
+{
+"w": "ทั้ง",
+"t": 18.82,
+"sp": false,
+"gold": false
+},
+{
+"w": "หมู่บ้าน",
+"t": 18.98,
+"sp": false,
+"gold": false
+},
+{
+"w": "ดับลง",
+"t": 19.54,
+"sp": false,
+"gold": false
+},
+{
+"w": "พร้อมกัน",
+"t": 20.02,
+"sp": false,
+"gold": false
+}
+]
+},
+{
+"t0": 21.44,
+"t1": 26.14,
+"words": [
+{
+"w": "ไม้ขีด",
+"t": 21.44,
+"sp": false,
+"gold": false
+},
+{
+"w": "ก้าน",
+"t": 22.0,
+"sp": false,
+"gold": false
+},
+{
+"w": "สุดท้าย",
+"t": 22.24,
+"sp": false,
+"gold": false
+},
+{
+"w": "ของ",
+"t": 22.72,
+"sp": false,
+"gold": false
+},
+{
+"w": "ลูกเกด",
+"t": 22.88,
+"sp": false,
+"gold": true
+},
+{
+"w": "ก็",
+"t": 23.64,
+"sp": true,
+"gold": false
+},
+{
+"w": "เปียก",
+"t": 23.84,
+"sp": false,
+"gold": false
+},
+{
+"w": "หิมะ",
+"t": 24.08,
+"sp": false,
+"gold": false
+},
+{
+"w": "จน",
+"t": 24.48,
+"sp": false,
+"gold": false
+},
+{
+"w": "จุด",
+"t": 24.72,
+"sp": false,
+"gold": false
+},
+{
+"w": "ไม่ติด",
+"t": 24.96,
+"sp": false,
+"gold": false
+}
+]
+},
+{
+"t0": 26.22,
+"t1": 30.7,
+"words": [
+{
+"w": "ลูกเกด",
+"t": 26.22,
+"sp": false,
+"gold": true
+},
+{
+"w": "นั่งลง",
+"t": 26.74,
+"sp": false,
+"gold": false
+},
+{
+"w": "ข้าง",
+"t": 27.26,
+"sp": false,
+"gold": false
+},
+{
+"w": "โคม",
+"t": 27.58,
+"sp": false,
+"gold": false
+},
+{
+"w": "ที่",
+"t": 27.82,
+"sp": false,
+"gold": false
+},
+{
+"w": "มืดสนิท",
+"t": 28.06,
+"sp": false,
+"gold": false
+},
+{
+"w": "ตัวสั่น",
+"t": 29.02,
+"sp": true,
+"gold": false
+},
+{
+"w": "ไป",
+"t": 29.66,
+"sp": false,
+"gold": false
+},
+{
+"w": "ด้วย",
+"t": 29.74,
+"sp": false,
+"gold": false
+},
+{
+"w": "ความหนาว",
+"t": 29.98,
+"sp": false,
+"gold": false
+}
+]
+},
+{
+"t0": 31.56,
+"t1": 37.4,
+"words": [
+{
+"w": "แล้ว",
+"t": 31.56,
+"sp": false,
+"gold": false
+},
+{
+"w": "เพื่อนๆ",
+"t": 31.72,
+"sp": false,
+"gold": false
+},
+{
+"w": "ก็มา",
+"t": 32.28,
+"sp": true,
+"gold": false
+},
+{
+"w": "นาก",
+"t": 33.16,
+"sp": true,
+"gold": false
+},
+{
+"w": "เอา",
+"t": 33.48,
+"sp": false,
+"gold": false
+},
+{
+"w": "ฟืน",
+"t": 33.72,
+"sp": false,
+"gold": false
+},
+{
+"w": "แพะ",
+"t": 34.44,
+"sp": true,
+"gold": false
+},
+{
+"w": "เอา",
+"t": 34.68,
+"sp": false,
+"gold": false
+},
+{
+"w": "หินเหล็กไฟ",
+"t": 34.84,
+"sp": false,
+"gold": false
+},
+{
+"w": "เพนกวิน",
+"t": 36.04,
+"sp": true,
+"gold": false
+},
+{
+"w": "เอา",
+"t": 36.6,
+"sp": false,
+"gold": false
+},
+{
+"w": "ผ้าห่ม",
+"t": 36.84,
+"sp": false,
+"gold": false
+}
+]
+},
+{
+"t0": 38.1,
+"t1": 41.62,
+"words": [
+{
+"w": "ทุกคน",
+"t": 38.1,
+"sp": false,
+"gold": false
+},
+{
+"w": "กาง",
+"t": 38.66,
+"sp": false,
+"gold": false
+},
+{
+"w": "ผ้า",
+"t": 38.98,
+"sp": false,
+"gold": false
+},
+{
+"w": "บังลม",
+"t": 39.22,
+"sp": false,
+"gold": false
+},
+{
+"w": "แล้ว",
+"t": 39.98,
+"sp": true,
+"gold": false
+},
+{
+"w": "เคาะ",
+"t": 40.18,
+"sp": false,
+"gold": false
+},
+{
+"w": "หิน",
+"t": 40.5,
+"sp": false,
+"gold": false
+},
+{
+"w": "ดัง",
+"t": 40.74,
+"sp": false,
+"gold": false
+},
+{
+"w": "ป๊อก",
+"t": 41.06,
+"sp": false,
+"gold": false
+},
+{
+"w": "ป๊อก",
+"t": 41.42,
+"sp": true,
+"gold": false
+}
+]
+},
+{
+"t0": 42.32,
+"t1": 46.86,
+"words": [
+{
+"w": "ประกายไฟ",
+"t": 42.32,
+"sp": false,
+"gold": false
+},
+{
+"w": "ดวง",
+"t": 42.96,
+"sp": false,
+"gold": false
+},
+{
+"w": "เล็ก",
+"t": 43.2,
+"sp": false,
+"gold": false
+},
+{
+"w": "จุด",
+"t": 43.76,
+"sp": true,
+"gold": false
+},
+{
+"w": "โคม",
+"t": 44.0,
+"sp": false,
+"gold": false
+},
+{
+"w": "ดวงแรก",
+"t": 44.24,
+"sp": false,
+"gold": false
+},
+{
+"w": "ให้",
+"t": 44.8,
+"sp": false,
+"gold": false
+},
+{
+"w": "สว่าง",
+"t": 45.04,
+"sp": false,
+"gold": false
+},
+{
+"w": "ขึ้น",
+"t": 45.44,
+"sp": false,
+"gold": false
+},
+{
+"w": "อีกครั้ง",
+"t": 45.6,
+"sp": false,
+"gold": false
+}
+]
+},
+{
+"t0": 46.94,
+"t1": 51.34,
+"words": [
+{
+"w": "ลูกเกด",
+"t": 46.94,
+"sp": false,
+"gold": true
+},
+{
+"w": "ส่งไฟ",
+"t": 47.5,
+"sp": false,
+"gold": false
+},
+{
+"w": "ต่อ",
+"t": 47.98,
+"sp": false,
+"gold": false
+},
+{
+"w": "ให้",
+"t": 48.22,
+"sp": false,
+"gold": false
+},
+{
+"w": "เพื่อนๆ",
+"t": 48.38,
+"sp": false,
+"gold": false
+},
+{
+"w": "ทีละดวง",
+"t": 48.94,
+"sp": true,
+"gold": false
+},
+{
+"w": "จน",
+"t": 49.94,
+"sp": true,
+"gold": false
+},
+{
+"w": "สว่าง",
+"t": 50.06,
+"sp": false,
+"gold": false
+},
+{
+"w": "ทั้ง",
+"t": 50.54,
+"sp": false,
+"gold": false
+},
+{
+"w": "หมู่บ้าน",
+"t": 50.7,
+"sp": false,
+"gold": false
+}
+]
+},
+{
+"t0": 52.12,
+"t1": 57.8,
+"words": [
+{
+"w": "คืนนั้น",
+"t": 52.12,
+"sp": false,
+"gold": false
+},
+{
+"w": "ทุกบ้าน",
+"t": 53.12,
+"sp": true,
+"gold": false
+},
+{
+"w": "อบอุ่น",
+"t": 53.72,
+"sp": false,
+"gold": false
+},
+{
+"w": "และ",
+"t": 54.6,
+"sp": true,
+"gold": false
+},
+{
+"w": "หลับ",
+"t": 54.68,
+"sp": false,
+"gold": false
+},
+{
+"w": "ฝันดี",
+"t": 55.0,
+"sp": false,
+"gold": false
+},
+{
+"w": "ใต้",
+"t": 55.88,
+"sp": true,
+"gold": false
+},
+{
+"w": "แสงโคม",
+"t": 56.12,
+"sp": false,
+"gold": false
+},
+{
+"w": "ของ",
+"t": 56.84,
+"sp": false,
+"gold": false
+},
+{
+"w": "ลูกเกด",
+"t": 57.0,
+"sp": false,
+"gold": true
+}
+]
+}
+]
+}
